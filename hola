@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TERRA Natural | Crema Hidratante Facial Natural</title>
+  <meta name="description" content="Crema hidratante facial natural con aloe vera ecológico, aceite de argán y miel de lavanda. Hidratación duradera, textura ligera y sin parabenos." />
+  <style>
+    :root {
+      --bg: #f7f3ec;
+      --surface: #fffdf9;
+      --text: #2d2a26;
+      --muted: #6a6258;
+      --line: #e6ddd0;
+      --accent: #6f8b62;
+      --accent-dark: #4f6845;
+      --warm: #d7b98f;
+      --shadow: 0 10px 30px rgba(54, 42, 26, 0.08);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #f8f5ef 0%, #f4eee5 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(92%, var(--max));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 72px 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 40px 0 24px;
+    }
+
+    .hero-wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+      padding: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.9rem;
+      color: var(--accent-dark);
+      background: #eef4ea;
+      border: 1px solid #d7e5d0;
+      padding: 8px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    h1, h2, h3, p {
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 26px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 22px 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .badges li {
+      background: #f3ede2;
+      border: 1px solid #e5d9c8;
+      color: #5a5147;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 16px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .mini-note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .product-box {
+      padding: 28px;
+      background: linear-gradient(180deg, #fffdf9 0%, #f6efe4 100%);
+    }
+
+    .product-box .price {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 8px 0 4px;
+    }
+
+    .product-box .meta {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .product-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .product-list li {
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .benefit {
+      padding: 26px;
+    }
+
+    .benefit h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .benefit p,
+    .ingredient p,
+    .testimonial p,
+    .price-box p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .ingredient-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .ingredient {
+      padding: 22px;
+    }
+
+    .ingredient strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.04rem;
+    }
+
+    .testimonial {
+      padding: 28px;
+      border-left: 4px solid var(--warm);
+    }
+
+    .testimonial .quote {
+      font-size: 1.06rem;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .author {
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    .price-box {
+      padding: 28px;
+    }
+
+    .price-box .big {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .price-points {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+    }
+
+    .price-points li {
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .final-cta {
+      text-align: center;
+      padding: 34px;
+    }
+
+    .final-cta p {
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 auto 22px;
+    }
+
+    footer {
+      padding: 28px 0 50px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-wrap,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-wrap {
+        padding: 24px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-wrap card">
+          <div>
+            <span class="eyebrow">Cosmética honesta para pieles exigentes</span>
+            <h1>Crema hidratante facial natural que dura</h1>
+            <p class="lead">
+              Una crema facial hidratante natural pensada para mujeres que quieren cuidar su piel con calma, eficacia y confianza.
+              Hidrata durante todo el día, se absorbe rápido y evita esa sensación pesada que tantas veces acaba decepcionando.
+            </p>
+
+            <ul class="badges">
+              <li>Aloe vera ecológico</li>
+              <li>Sin parabenos</li>
+              <li>Fabricada en España</li>
+              <li>Vidrio reciclado</li>
+            </ul>
+
+            <div class="cta-row">
+              <a href="#compra" class="btn">Quiero una hidratación natural que se sienta bien</a>
+              <span class="mini-note">75 ml · 28 €</span>
+            </div>
+          </div>
+
+          <aside class="product-box card">
+            <p class="mini-note">TERRA Natural</p>
+            <div class="price">28 €</div>
+            <p class="meta">75 ml · uso diario · textura ligera</p>
+            <ul class="product-list">
+              <li>Hidratación duradera sin sensación grasa</li>
+              <li>Ideal como crema facial natural piel sensible</li>
+              <li>Fórmula clara, sin ingredientes innecesarios</li>
+              <li>Se integra bien en una rutina sencilla</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Cuando tu piel necesita hidratación, pero no exceso</h2>
+        <p class="lead">
+          Muchas mujeres buscan una crema hidratante facial sin parabenos que cuide de verdad, pero sin fórmulas densas, promesas exageradas ni ingredientes que no saben identificar.
+          TERRA Natural responde a esa necesidad con una textura ligera, una fórmula comprensible y una hidratación que acompaña tu piel durante horas.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Los 3 beneficios principales</h2>
+        <div class="grid-3">
+          <article class="benefit card">
+            <h3>Hidrata</h3>
+            <p>Ayuda a mantener la piel cómoda durante todo el día sin pedir reaplicaciones constantes.</p>
+          </article>
+          <article class="benefit card">
+            <h3>Nutre</h3>
+            <p>Aporta cuidado y suavidad sin dejar brillo excesivo ni sensación pesada.</p>
+          </article>
+          <article class="benefit card">
+            <h3>Calma</h3>
+            <p>Es una crema facial natural textura ligera pensada para quien busca bienestar y sencillez en su rutina.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Ingredientes explicados, sin complicaciones</h2>
+        <div class="ingredient-list">
+          <div class="ingredient card">
+            <strong>Aloe vera ecológico</strong>
+            <p>Hidrata, refresca y ayuda a que la piel se sienta más cómoda desde la aplicación.</p>
+          </div>
+          <div class="ingredient card">
+            <strong>Aceite de argán</strong>
+            <p>Nutre sin aportar pesadez y deja la piel suave, flexible y cuidada.</p>
+          </div>
+          <div class="ingredient card">
+            <strong>Miel de lavanda</strong>
+            <p>Contribuye a retener la hidratación y aporta una sensación calmante muy agradable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Lo que notó una clienta</h2>
+        <div class="testimonial card">
+          <p class="quote">
+            “Tengo 46 años, la piel sensible y llevaba tiempo buscando una crema hidratante facial natural que no me dejara brillo ni me irritara.
+            Con TERRA noto la piel más cómoda toda la mañana y, sobre todo, más tranquila.”
+          </p>
+          <p class="author">Elena, 46 años · Zaragoza</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compra">
+      <div class="container">
+        <h2>Precio y garantía</h2>
+        <div class="price-box card">
+          <div class="big">28 € · 75 ml</div>
+          <p>
+            Una crema facial natural piel sensible formulada para acompañarte a diario con una sensación ligera, clara y agradable.
+          </p>
+          <ul class="price-points">
+            <li>Envío gratis desde 40 €</li>
+            <li>30 días de devolución</li>
+            <li>Fabricación española</li>
+            <li>Packaging de vidrio reciclado</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="final-cta card">
+          <h2>Tu rutina puede ser más simple y más honesta</h2>
+          <p>
+            Si buscas una crema hidratante facial natural que cuide sin saturar, TERRA Natural está hecha para eso:
+            hidratación duradera, textura ligera y una fórmula que puedes entender.
+          </p>
+          <a href="#" class="btn">Sí, quiero probar una crema que mi piel entienda</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    TERRA Natural · Cosmética honesta · Ingredientes que puedes entender
+  </footer>
+
+</body>
+</html>
